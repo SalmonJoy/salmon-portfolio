@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Optional spare-time Memory Match game by Salmon Joy."
+    />
+    <title>Memory Match | Salmon Joy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#game">Skip to game</a>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="./index.html">Salmon Joy</a>
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Open menu"
+        >
+          ☰
+        </button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="./index.html">Portfolio Home</a></li>
+          <li><a href="#game">Play Game</a></li>
+          <li><a href="./index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section id="game" class="section reveal">
+        <p class="eyebrow">Optional spare-time activity</p>
+        <h1 class="game-title">Memory Match</h1>
+        <p class="game-lead">
+          Flip cards, find all matching pairs, and try to beat your best score.
+        </p>
+
+        <div class="card game-toolbar">
+          <div class="game-stats" role="status" aria-live="polite">
+            <p>Moves: <span id="moves">0</span></p>
+            <p>Time: <span id="timer">0s</span></p>
+            <p>Best: <span id="best-score">--</span></p>
+          </div>
+          <div class="cta-row">
+            <button class="btn btn-primary" id="restart-btn" type="button">
+              Restart Game
+            </button>
+            <a class="btn btn-secondary" href="./index.html">Back to Portfolio</a>
+          </div>
+        </div>
+
+        <div class="memory-board" id="memory-board" aria-label="Memory card board"></div>
+        <p id="game-message" class="game-message" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Salmon Joy</p>
+        <p>Senior AI Engineer and Trainer</p>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+    <script src="./game.js"></script>
+  </body>
+</html>
